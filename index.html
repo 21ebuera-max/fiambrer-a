@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Delicia | Fiambrería</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <a class="logo" href="#inicio">🧀 <span>La Delicia<small>FIAMBRERÍA</small></span></a>
+        <nav class="navigation">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <button class="cart-button" aria-label="Carrito">🛒 <span id="cart-count">0</span></button>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <p class="eyebrow">CALIDAD Y SABOR</p>
+                <h1>La Delicia</h1>
+                <h2>Fiambrería</h2>
+                <p>Los mejores sabores, frescos y cerca tuyo.</p>
+                <a class="button" href="#productos">Ver productos</a>
+            </div>
+        </section>
+
+
+        <section class="products section" id="productos">
+            <div class="section-heading">
+                <span></span>
+                <h2>Nuestros productos</h2>
+                <span></span>
+            </div>
+            <p class="section-subtitle">Elegí tus favoritos</p>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo- ham-placeholder" alt="Jamón cocido" onerror="this.src='https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80'">
+                    <div class="product-info">
+                        <h3>Jamón cocido</h3>
+                        <p class="price">$1.850 / kg</p>
+                        <button class="add-button" data-product="Jamón cocido">Agregar al carrito</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=700&q=80" alt="Queso" />
+                    <div class="product-info">
+                        <h3>Queso Tybo</h3>
+                        <p class="price">$1.950 / kg</p>
+                        <button class="add-button" data-product="Queso Tybo">Agregar al carrito</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1558010597-9a8e3d6b3a5b?auto=format&fit=crop&w=700&q=80" alt="Salame" />
+                    <div class="product-info">
+                        <h3>Salame</h3>
+                        <p class="price">$2.100 / kg</p>
+                        <button class="add-button" data-product="Salame">Agregar al carrito</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=700&q=80" alt="Mortadela" />
+                    <div class="product-info">
+                        <h3>Mortadela</h3>
+                        <p class="price">$1.700 / kg</p>
+                        <button class="add-button" data-product="Mortadela">Agregar al carrito</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="about section" id="nosotros">
+            <div class="about-photo"></div>
+            <div class="about-text">
+                <h2>Sobre nosotros</h2>
+                <p>En La Delicia trabajamos con productos frescos y seleccionados para que disfrutes el sabor de siempre. Te esperamos con buena atención y precios accesibles.</p>
+                <ul>
+                    <li>✓ Productos de calidad</li>
+                    <li>✓ Atención personalizada</li>
+                    <li>✓ Variedad para tus picadas</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="contact section" id="contacto">
+            <h2>¡Te esperamos!</h2>
+            <p>Consultá por productos, pedidos y promociones.</p>
+            <a class="button" href="https://wa.me/5491112345678" target="_blank" rel="noopener">Contactar por WhatsApp</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer-logo">🧀 La Delicia · Fiambrería</p>
+        <p>Horario: Lunes a sábado · 9:00 a 20:00</p>
+        <p>© 2025 La Delicia. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

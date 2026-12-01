@@ -1,0 +1,302 @@
+/* Configuración general */
+:root {
+    --red: #c91b18;
+    --dark: #171513;
+    --cream: #fff7ef;
+    --text: #24201d;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Encabezado y navegación */
+.header {
+    align-items: center;
+    background: var(--dark);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 5%;
+}
+
+.logo {
+    align-items: center;
+    color: white;
+    display: flex;
+    font-size: 1.6rem;
+    font-weight: bold;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.logo small {
+    display: block;
+    font-size: 0.65rem;
+    letter-spacing: 4px;
+    text-align: center;
+}
+
+.navigation {
+    display: flex;
+    gap: 26px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    color: #ff6b60;
+}
+
+.cart-button {
+    background: transparent;
+    border: 0;
+    color: white;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+/* Banner principal */
+.hero {
+    align-items: center;
+    background: linear-gradient(90deg, rgba(20, 15, 12, 0.86), rgba(20, 15, 12, 0.15)),
+        url('../img/referencia-fiambreria.png') center 32% / cover;
+    color: white;
+    display: flex;
+    min-height: 390px;
+    padding: 50px 8%;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.eyebrow {
+    color: #ff6960;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: clamp(3rem, 8vw, 5rem);
+    line-height: 1.05;
+}
+
+.hero h2 {
+    font-size: 1.7rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.hero-content > p:not(.eyebrow) {
+    font-size: 1.15rem;
+    margin: 15px 0 24px;
+}
+
+.button {
+    background: var(--red);
+    border-radius: 30px;
+    color: white;
+    display: inline-block;
+    font-weight: bold;
+    padding: 12px 26px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.button:hover,
+.add-button:hover {
+    background: #9f1311;
+}
+
+/* Productos */
+.section {
+    padding: 55px 5%;
+}
+
+.section-heading {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.section-heading span {
+    background: var(--red);
+    height: 2px;
+    max-width: 130px;
+    width: 15%;
+}
+
+.section-heading h2,
+.about-text h2,
+.contact h2 {
+    font-size: 2rem;
+}
+
+.section-subtitle {
+    margin: 8px 0 28px;
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    gap: 22px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.product-card {
+    background: white;
+    border: 1px solid #eaded4;
+    border-radius: 14px;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+}
+
+.product-card img {
+    display: block;
+    height: 190px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.product-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.price {
+    color: var(--red);
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 6px 0 12px;
+}
+
+.add-button {
+    background: var(--red);
+    border: 0;
+    border-radius: 24px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 10px 18px;
+}
+
+/* Sección de presentación */
+.about {
+    align-items: center;
+    background: #f0e2d4;
+    display: grid;
+    gap: 35px;
+    grid-template-columns: 1fr 1fr;
+}
+
+.about-photo {
+    background: url('../img/referencia-fiambreria.png') center / cover;
+    border-radius: 12px;
+    min-height: 280px;
+}
+
+.about-text p {
+    margin: 14px 0;
+}
+
+.about-text ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.about-text li {
+    margin: 7px 0;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 10px 0 22px;
+}
+
+/* Pie de página */
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 25px 5%;
+    text-align: center;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+.footer-logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* Adaptación para pantallas chicas */
+@media (max-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        order: 3;
+        width: 100%;
+    }
+
+    .hero {
+        min-height: 330px;
+        padding: 35px 7%;
+    }
+
+    .hero h2 {
+        font-size: 1.25rem;
+    }
+
+    .section {
+        padding: 38px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 1.5rem;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+}
